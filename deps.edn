@@ -10,4 +10,4 @@
  :aliases
  {:dev
   {:extra-deps
-   {io.github.metabase/metabase {:git/tag "v0.65.8", :git/sha "b59d815"}}}}}
+   {io.github.metabase/metabase {:git/tag "v0.66.1", :git/sha "a32bb10"}}}}}
